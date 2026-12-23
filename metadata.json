@@ -1,0 +1,6 @@
+{
+  "name": "StudyAI",
+  "description": "Your personal AI study assistant to turn lecture notes, PDFs, and documents into summaries, interactive flashcards, quizzes, study plans, and performance analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
